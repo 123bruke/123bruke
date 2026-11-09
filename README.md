@@ -3,7 +3,7 @@
 ## AI and Fullstack Engineer 
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&size=28&center=true&vCenter=true&width=650&lines=Biruk+Ahmye;Machine+Learning+%26+AI+Engineer;Building+intelligent+solutions;Always+learning+%26+improving" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&size=28&center=true&vCenter=true&width=650&lines=Biruk+Ahmye;Machine+Learning+%26+AI+Engineer;Building+intelligent+solutions;Always+learning" alt="Typing animation"/>
 </h1>
 
 <p align="center">
@@ -43,6 +43,13 @@ Self-motivated Machine Learning and AI Engineer student passionate about buildin
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"/>
   <img src="https://img.shields.io/badge/XGBoost-00A0DF?style=for-the-badge" alt="XGBoost"/>
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+  <img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge" alt="YOLO"/>
+  <img src="https://img.shields.io/badge/ResNet18-5C2D91?style=for-the-badge" alt="ResNet18"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge" alt="Large Language Models"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge" alt="LangGraph"/>
+  <img src="https://img.shields.io/badge/Knowledge%20Graphs-00897B?style=for-the-badge" alt="Knowledge Graphs"/>
 </p>
 
 ### Web Development & Frameworks
@@ -60,12 +67,14 @@ Self-motivated Machine Learning and AI Engineer student passionate about buildin
   <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j"/>
 </p>
 
 ### Tools & Platforms
 <p>
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI/CD"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="Azure"/>
