@@ -12,19 +12,6 @@
 
 ---
 
-## About Me
-
-Self-motivated Machine Learning and AI Engineer student passionate about building intelligent systems that solve real-world problems. I focus on practical, production-ready AI solutions.
-
-- Focused on Machine Learning and AI engineering
-- Problem-solving and algorithmic thinking
-- Active in data science competitions (Kaggle)
-- Building AI-powered full-stack applications
-- Deploying ML models to production
-
----
-
-## Tech Stack
 
 ### Programming Languages
 <p>
